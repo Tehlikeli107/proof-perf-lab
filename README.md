@@ -9,11 +9,11 @@ This project treats optimization as a two-part claim:
 1. the optimized version is faster
 2. the optimized version preserves behavior
 
-The first version of the lab is intentionally small. It includes one benchmarkable transformation family and one explicit correctness oracle.
+The lab is intentionally small and focuses on benchmarkable transformations with explicit correctness oracles.
 
 ## Initial experiments
 
-The lab currently includes two small experiment families:
+The lab currently includes three small experiment families:
 
 - regex extraction
   - `baseline`: compiles the regex pattern on every call
@@ -72,3 +72,7 @@ Each experiment should follow the same shape:
 1. Add property-based testing for transformation pairs.
 2. Add report generation across multiple runs.
 3. Add more transform families such as parsers, traversal logic, and deterministic parallelization.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
